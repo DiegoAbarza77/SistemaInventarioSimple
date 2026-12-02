@@ -1,0 +1,89 @@
+Sistema de Inventario Simple
+
+Este sistema se usara para practicar diferentes areas de la practica informatica, su principal objetivo es crear un sistema de gestion de inventario para una empresa con una arquitectura que permita incorporar una aplicación móvil mucho mas adelante, deseo que me ayudes a practicar y poder crear todo yo desde 0 y que puedas guiarme para hacer algunas cosas y aprender porque no cacho mucho de C#
+
+
+Tecnologías que se usaran
+
+C# --> Lenguaje principal
+
+.NET 10 LTS --> Backend
+
+ASP.NET Core Web API--> Crear servicios y APIs
+
+SQL Server Express --> Base de datos local
+
+SSMS --> Administrar SQL Server
+
+Entity Framework Core --> Acceso a datos
+
+ADO.NET--> Aprender a ejecutar procedimientos almacenados
+
+Swagger / OpenAPI  --> Probar la API
+
+Git + GitHub  --> Control de versiones
+
+Visual Studio	--> Entorno de desarrollo
+
+
+Módulos a desarrollar del proyecto
+
+Productos --> Registrar, consultar, editar y eliminar
+Inventario --> Controlar Existencias y movimientos 
+Proveedores --> Administrar proveedores
+Reportes --> Consultar Estadísticas
+
+
+Próximamente incorporaremos:
+- Usuarios y roles.
+- Autenticación.
+- Registro de auditoría.
+- Aplicación web.
+- Aplicación móvil.
+- Integración entre sistemas.
+
+
+Arquitectura
+
+
+FrontEnd --> ASP.NET Core Web API --> Capa de acceso a datos --> SQL Server Express --> Aplicación móvil futura
+
+
+4. Plan de trabajo por etapas
+Vamos a desarrollarlo progresivamente. Cada etapa tendrá tareas, objetivos y pruebas.
+Etapa	Trabajo	Resultado
+1	Análisis y planificación	Requerimientos y arquitectura
+2	Configuración del entorno	.NET y SQL Server funcionando
+3	Diseño de base de datos	Tablas y relaciones
+4	SQL Server	Consultas y procedimientos almacenados
+5	Backend C#	API REST y lógica de negocio
+6	Integración	C# conectado con SQL Server
+7	Pruebas	Postman y pruebas funcionales
+8	Frontend web	Interfaz del sistema
+9	Seguridad	Autenticación, roles y auditoría
+10	Aplicación móvil	Consumo de la API
+
+EJEMPLO
+
+Desarrollar módulo de productos
+
+Tu supervisor solicita que el sistema permita registrar productos con nombre, descripción, precio y stock.
+
+Tú tendrás que:
+1. Analizar el requerimiento.
+2. Identificar las tablas necesarias.
+3. Crear la estructura SQL.
+4. Desarrollar el código C#.
+5. Probar la funcionalidad.
+6. Documentar el trabajo.
+Yo te ayudaré como mentor técnico: explicaremos el código, revisaremos errores y evaluaremos si la solución está bien construida.
+
+
+
+
+
+
+
+
+
+
