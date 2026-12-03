@@ -1,8 +1,14 @@
+using Inventario.Data;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+
+builder.Services.AddDbContext<InventarioDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("InventarioDb")));
 
 var app = builder.Build();
 
@@ -10,7 +16,12 @@ var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
-  
+
+    app.UseSwaggerUI(options =>
+    {
+        options.SwaggerEndpoint("/openapi/v1.json", "Inventario API v1");
+    });
+
 }
 
 app.UseHttpsRedirection();
@@ -33,6 +44,13 @@ app.MapGet("/weatherforecast", () =>
     return forecast;
 })
 .WithName("GetWeatherForecast");
+
+
+app.MapGet("/categorias", async (InventarioDbContext db) =>
+{
+    return await db.Categorias.ToListAsync();
+});
+
 
 app.Run();
 
